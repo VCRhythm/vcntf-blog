@@ -6,7 +6,7 @@ excerpt: An interesting model suggesting a service-first marketplace may balk mo
 draft: false
 words: "400"
 ---
-As the U.S. Central Bank and Bank of England seem certain to raise interest rates by 1/4 - 1/2 pt in December, Bruce C. Greenwald and Josepth E. Stiglitz offer a compelling model that we may not be able to rely on tightening monetary policy leading to a real cooling in prices as wielded by the Fed throughout the 1980s, 90s, and 2000s.
+With quarter-point hikes by the Federal Reserve and the Bank of England the leading market expectation for December as of November 20, Bruce C. Greenwald and Josepth E. Stiglitz offer a compelling model that we may not be able to rely on tightening monetary policy leading to a real cooling in prices as wielded by the Fed throughout the 1980s, 90s, and 2000s.
 
 Going back to Volcker's turn atop the Fed, as long as the FOMC rates came out consistent and confident, growth and inflation seemed well swung by monetary policy. Higher interest rates and tighter policy when the economy was burning a little hot, lower interest rates and easing if the economy needed a little boost.
 
