@@ -1,5 +1,5 @@
 ---
-import { getSortedPosts } from '../lib/posts';
+import { formatDate, getSortedPosts } from '../lib/posts';
 import { getSpyReturns } from '../lib/spy-returns';
 import Base from '../layouts/Base.astro';
 
@@ -34,7 +34,7 @@ const fetchedOn = new Intl.DateTimeFormat('en-US', {
       <article class="postrow">
         <a href={`/posts/${p.id}/`}>
           <h3>{p.data.title}</h3>
-          <div class="meta">{p.data.category ?? 'Post'} · {p.data.date.toLocaleDateString('en-US', { month:'short', day:'numeric', year:'numeric' })}</div>
+          <div class="meta">{p.data.category ?? 'Post'} · {formatDate(p.data.date)}</div>
           {p.data.excerpt && <p class="excerpt">{p.data.excerpt}</p>}
         </a>
       </article>

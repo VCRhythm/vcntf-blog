@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
-import { getSortedPosts } from '../../lib/posts';
+import { formatDate, getSortedPosts } from '../../lib/posts';
+import { inlineCharts } from '../../lib/charts';
 import Base from '../../layouts/Base.astro';
 
 export async function getStaticPaths() {
@@ -14,13 +15,15 @@ export async function getStaticPaths() {
 
 const { post, prev, next } = Astro.props;
 const { Content } = await render(post);
+// Charts are written into the page here, so they can use the theme's colors.
+const body = await inlineCharts(post.rendered?.html);
 ---
 <Base title={`${post.data.title} — VCNTF`}>
   <article class="prose">
-    <div class="meta">{post.data.category ?? 'Post'} · {post.data.date.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'})}</div>
+    <div class="meta">{post.data.category ?? 'Post'} · {formatDate(post.data.date, 'long')}</div>
     <h1>{post.data.title}</h1>
     <div class="body">
-      <Content />
+      {body ? <Fragment set:html={body} /> : <Content />}
     </div>
   </article>
   <nav class="postnav" aria-label="Post navigation">

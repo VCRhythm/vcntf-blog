@@ -9,7 +9,7 @@ export async function getStaticPaths() {
 
 const { game } = Astro.props;
 const { Content } = await render(game);
-const started = game.data.started.getFullYear();
+const started = game.data.started.getUTCFullYear(); // the date is read as midnight UTC, so read the year in UTC too
 const link = game.data.link ? new URL(game.data.link) : null;
 const linkLabel = link?.host.endsWith('roblox.com') ? 'Play on Roblox' : link?.host;
 ---
