@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="About — VCNTF">
+  <section class="about">
+    <div class="masthead">
+      <img class="portrait" src="/author.jpg" alt="Tristan Hardy" width="640" height="853" />
+      <div class="masthead-text">
+        <p class="kicker">About the author</p>
+        <h1>Tristan Hardy</h1>
+        <p class="deck">Writer, game-economy consultant, and author of VCNTF.</p>
+      </div>
+    </div>
+
+    <div class="bio">
+      <p>Tristan Hardy spent seven years as a director of product management at Epic Games, leading the teams behind paid media, player lifecycle and growth analytics for a portfolio that reached more than 100 million monthly active players. He designed and owned Fortnite's skill-based matchmaking and its Discovery system, the algorithm that decides which modes players see, and was product owner of the Player Journey team. Before Epic he was a product manager at Glu Mobile, running live operations, roadmaps and in-game economies for three free-to-play mobile games accounting for more than $40 million a year in bookings, and earlier consulted on data and financial analysis for federal clients at Booz Allen Hamilton.</p>
+
+      <p>He has run his own studio, Vacant Frequency, since 2014, building games first in Unity and now on Roblox — <a href="/games/scare/">Centralia</a>, <a href="/games/iso/">Project ISO</a>, <a href="/games/hotfrog/">Hot Frog</a> and <a href="/games/tactics/">Tactics</a> — and makes Island Pulse, an Android app for tracking play across Fortnite islands and Roblox experiences. He now advises Fortnite Creative and UEFN teams on economy design, engagement payouts and in-island transactions through <a href="https://payoutstrategy.gg/">Payout Strategy Group</a>.</p>
+
+      <p>VCNTF is his blog on how economies behave, from central-bank rates and inflation to the currencies inside games, and on where players' time goes. He studied economics at William &amp; Mary and regulatory law at George Mason, and lives in North Carolina.</p>
+    </div>
+
+    <p class="contact">He can be reached at <a href="mailto:tristan@vfreq.com">tristan@vfreq.com</a>.</p>
+  </section>
+</Base>
+
+<style>
+  .about { padding-top:48px; }
+  .masthead { display:flex; align-items:flex-start; gap:22px; margin-bottom:28px; padding-bottom:24px; border-bottom:1px solid var(--rule); }
+  .portrait { flex:0 0 132px; width:132px; height:auto; display:block; }
+  .masthead-text { min-width:0; }
+  .kicker { margin:0 0 10px; font:600 12px/1 system-ui,-apple-system,'Segoe UI',sans-serif; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); }
+  h1 { font-size:32px; line-height:1.2; margin:0 0 10px; }
+  .deck { margin:0; font-family:Georgia,'Times New Roman',serif; font-size:19px; line-height:1.5; color:var(--ink-soft); }
+  @media (max-width:520px) {
+    .masthead { flex-direction:column; gap:16px; }
+    .portrait { flex:none; width:112px; }
+  }
+  .bio { font-family:Georgia,'Times New Roman',serif; font-size:18px; line-height:1.7; }
+  .bio p { margin:0 0 1.1em; }
+  .about a { text-decoration:underline; }
+  .contact { margin:28px 0 0; padding-top:20px; border-top:1px solid var(--rule); font-size:15px; color:var(--ink-soft); }
+</style>
