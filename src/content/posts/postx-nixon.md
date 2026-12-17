@@ -4,7 +4,6 @@ date: 2026-11-04
 category: [Economics]
 excerpt: A Currency Can Be a Subsidy
 draft: true
-words:
 ---
 ## The Nixon story
 

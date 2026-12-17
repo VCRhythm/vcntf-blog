@@ -8,6 +8,7 @@ const posts = defineCollection({
     date: z.coerce.date(),
     category: z.array(z.string()).optional(),
     excerpt: z.string().optional(),
+    words: z.coerce.number().optional(),
     draft: z.boolean().default(false),
   }),
 });
