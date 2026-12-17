@@ -1,7 +1,9 @@
 ---
-title: "Hours Played, Issue 1: GTA VI Took 40% of the Week"
+title: "Hours Played, Issue 2: GTA VI Took 40% of the Week"
 date: 2026-12-09
-category: [Games]
+category:
+  - Games
+  - Hours Played
 excerpt: GTA VI took over 40% of console hours for launch week. Where did those hours come from?
 draft: false
 words: "800"

@@ -1,7 +1,9 @@
 ---
-title: Roblox Is Coming Back. Watch the Hours.
+title: "Hours Played, Issue 1: Roblox Is Coming Back. Watch the Hours."
 date: 2026-12-07
-category: [Games]
+category:
+  - Games
+  - Hours Played
 excerpt: Watching Roblox's earnings call, I expected to investigate Roblox's numbers and see a shrinking product. Instead, I was surprised how robust Roblox's growth has been these past two quarters.
 draft: false
 words: "2400"
