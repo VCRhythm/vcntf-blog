@@ -4,7 +4,7 @@ date: 2026-12-07
 category: Games
 excerpt: Watching Roblox's earnings call, I expected to investigate Roblox's numbers and see a shrinking product. Instead, I was surprised how robust Roblox's growth has been these past two quarters.
 draft: false
-words: "2000"
+words: "2400"
 ---
 Roblox [told investors on its third-quarter call](https://s27.q4cdn.com/984876518/files/content_files/Roblox-Q3-2026-Earnings-Conference-Call-Transcript_.pdf) that retention, adjusted for the seasons, was the best it had been since 2021. I went into the filings expecting to find a shrinking product, and for a while that is exactly what I found. Bookings [fell 12%](https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm) from a year earlier. The average player logged [6% less time per day](https://s27.q4cdn.com/984876518/files/content_files/Q3-2026-Investor-Data-Sheet.pdf). My first model had 2027 bookings falling 8%.
 

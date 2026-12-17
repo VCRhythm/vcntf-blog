@@ -3,35 +3,41 @@ title: At the Precipice of Interest, pt. 7
 date: 2026-12-16
 category: Economics
 excerpt: The Fed hiked and the bond market believed it, but the cost of a high real rate is landing on wages and hiring
-draft: true
+draft: false
 words: "710"
 ---
-The Fed raised rates on Wednesday. A quarter point, unanimous, taking the target range to 4.00% to 4.25%. Markets had priced it for weeks, so the hike itself was not the news. The news was what the bond market did next.
+The Fed unanimously (which the betting markets had mostly solidified on about 2 weeks earlier) raised rates last Wednesday by a quarter point, taking the target range to 4.00% to 4.25%. Markets had (mostly) priced it for weeks, so the hike itself was not the news. But the idea that there will be possible *three* additional hikes next year was immediately reflected in the bond market.
 
-### The long end believed it
+### Belief is in the Looong End
 
 In pt. 6 we looked at the worst case: rate hikes that slow everything except prices, until the public stops believing the Fed can win. If that were starting, long-term yields would *rise* after a hike, because lenders would want more to hold dollars through a decade of inflation.
 
-They fell.
+But, whew, they didn't. They fell.
 
-- The 10-year Treasury dropped from 5.01% to 4.92% on the day of the decision.
-- The 30-year fell from 5.38% to 5.31%.
-- The 10-year inflation-protected yield fell from 2.88% to 2.81%, which leaves about 2.1% of expected inflation priced into the 10-year.
+- The 10-year Treasury dropped from 5.01% to 4.92% on the day of the decision
+- The 30-year fell from 5.38% to 5.31%
+- The 10-year inflation-protected yield fell from 2.88% to 2.81%, which leaves about 2.1% of expected inflation priced into the 10-year
 
-A 2.1% breakeven with CPI running at 3.7% is the market saying it trusts the Fed to bring inflation back. Warsh said the same thing from the podium: longer-term expectations "remain well anchored." For now, the 1970s scenario is not in the price.
+A 2.1% breakeven with CPI running at 3.7% is the market saying it trusts the Fed to bring inflation back. Warsh said the same thing from the podium in his slightly "dovish" speech on the day of the hike: longer-term expectations "remain well anchored."
 
-### What the market does accept is a high real rate
+### But the Rate is Definitely Rising
 
-Take expected inflation out and the 10-year still pays about 2.8%. That is the real price of borrowing for ten years, and it is high. The dot plot now has the Fed at 4.6% by the end of 2027, two more hikes, and eight officials see three.
+Take expected inflation out and the 10-year still pays about 2.8%. That's high. The dot plot now has the Fed at 4.6% by the end of 2027, two more hikes, and eight officials see three.
 
-In [pt. 3](/posts/post6-interest-is-the-price-of-borrowing/) and [The AI Buildout Is Bidding for the Future](/posts/post8-the-ai-buildout-is-bidding-for-the-future/) we argued that this price is being set by borrowers, not by the Fed. AI companies borrowing for land, compute and electricity. Governments borrowing for energy and defense. That bid has not slowed. Hyperscaler investment-grade bond issuance reached $218 billion by early October, more than double all of 2025. Lenders are charging them for it: their spread over the corporate index widened to 119 basis points, against 86 for the index as a whole.
+```mermaid
+xychart-beta
+    title "10-year TIPS real yield, %"
+    x-axis [2022, 2023, 2024, 2025, "mid-2026", "Dec 2026"]
+    y-axis "Real yield (%)" 0 --> 3.5
+    line [1.0, 2.4, 1.9, 1.9, 2.5, 2.81]
+```
 
-The Fed sets the shortest rate. The longest borrowers are setting the rest.
+In [pt. 3](/posts/post6-interest-is-the-price-of-borrowing/) and [The AI Buildout Is Bidding for the Future](/posts/post8-the-ai-buildout-is-bidding-for-the-future/), I argued that this price is being set by borrowers, not by the Fed. AI companies borrowing for land, compute and electricity. Governments borrowing for energy and defense. That's still happening even as these same companies are getting hit hard in the market. Hyperscaler investment-grade bond issuance reached $218 billion by early October, more than double all of 2025. And as AI skepticism (and political push-back) arises from the public at large, lenders are charging them for it: their spread over the corporate index widened to 119 basis points, against 86 for the index as a whole.
 
-### November, by the numbers
+### November Numbers
 
 - **CPI:** down 0.1% for the month and 3.7% over the year, from 4.1%. Gasoline fell 8.6%. Core rose 0.2%, shelter 0.4% and food 0.5%. The relief came from the pump. Services kept climbing, which is exactly the Phelps-Winter pattern from pt. 6.
-- **ISM:** in [pt. 1](/posts/post4/) we said the cliff arrives when the backlog of orders slides under 50. It hasn't. The backlog eased to 53.6 from 54.6. Something else happened instead: new orders rose to 56.9 while production fell to 54.8. In October factories were producing faster than orders came in, borrowing growth from future months. In November orders pulled ahead again. Prices eased to 70.2 from 75.2, and supplier deliveries slowed further, to 60.2.
+- **ISM:** in [pt. 1](/posts/post4/), I said the cliff arrives when the backlog of orders slides under 50. It hasn't. The backlog eased to 53.6 from 54.6. Something else happened instead: new orders rose to 56.9 while production fell to 54.8. In October factories were producing faster than orders came in, borrowing growth from future months. In November orders pulled ahead again. Prices eased to 70.2 from 75.2, and supplier deliveries slowed further, to 60.2.
 - **Jobs:** payrolls fell by 6,000. September and October were revised down by a combined 78,000, which leaves September at just 3,000. Unemployment held at 4.0%. Average hourly earnings are up 3.0% over the year.
 
 ### Who pays now

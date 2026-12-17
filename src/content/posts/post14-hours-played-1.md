@@ -1,17 +1,16 @@
 ---
 title: "Hours Played, Issue 1: GTA VI Took 40% of the Week"
-date: 2026-12-16
+date: 2026-12-09
 category: Games
-excerpt: "GTA VI took 40% of the week. Where did those hours come from?"
-draft: true
-words: "805"
+excerpt: GTA VI took over 40% of console hours for launch week. Where did those hours come from?
+draft: false
+words: "800"
 ---
-
 Nothing is more important than Hours. They can tell you how many players you have, how much time they’re playing, and how much they’re spending. And every hour your game wins, another game loses (although YouTube and TikTok are probably sharing your hours!)
 
-This newsletter is about where those hours go and what they're worth. I worked on Fortnite from 2018 - 2025, including leading Product (social, player journey, gameplay) and Growth teams (paid media, growth marketing) when it passed 110 million monthly players. Now I build Roblox games and look at the industry as an investor. Each week I'll pick one number that explains the business and explain what it means. I am using AI to help draft my ideas while I hold final edit.
+This newsletter is about where those hours go and what they're worth. I worked on Fortnite from 2018 - 2025, including leading Product (social, player journey, gameplay) and Growth teams (paid media, growth marketing) when it passed 110M monthly players. Now I build Roblox games and look at the industry as an investor. Each week I'll pick one number that explains the business and explain what it means. I am using AI to help draft my ideas while I hold final edit.
 
-## The number: 40%
+## 40%
 
 In its first week, GTA VI took more than 40% of all playtime on PlayStation 5 and Xbox, according to Circana. No other game had more than 7%.
 
@@ -19,9 +18,9 @@ Take-Two says GTA VI sold $3.79B at retail on day one, after 32.5M copies were s
 
 But Hours are where you learn if this game has legs. Hours lead to Retention, and Retention feeds GTA Online and all the DLC they hope to spend. On PS5 alone, 39M players logged 683M hours in the first four days. That's 17.4 hours each.
 
-A game that averages 10 hours a month from its players is incredibly healthy, because a games’ hours are \[name of distribution\] and that means your most engaged players are spending their entire month with your game.
+A game that averages 10 hours a month from its players is incredibly healthy, because a games’ hours are extremely long tailed, and that means your most engaged players are spending an extreme number of hours in that month with your game.
 
-## Every big launch is going to tax someone’s hours
+## Every big launch is going steal someone’s hours
 
 Some of that time is new: lapsed players came back (old heads who are comparing this thing to San Andreas) and people took time off work. But the rest of it was borrowed from other console games like FIFA and Madden and even across other platforms.
 
@@ -41,11 +40,9 @@ On December 8, Roblox began rolling out Build, its AI tool for making games on a
 
 That average hours number will be super interesting to watch as Rockstar converts a single player experience into a multiplayer live service world. They did it successfully with GTA 5, and I’m curious if their product folks are watching that number for when it dips down to 10 hours to release the first major Online offering. I’m curious to trend this number backwards across GTA Online and see how this month compares to what they’ve been experiencing.
 
-Regardless, if it maintains, other console games, and other console game launches, will have another large “black hole” game they must contend with!
+We'll also get a chance to guess *how much* of the GTA population is from previously "lapsed" console players. They inherently churn faster, and if GTA hours drop off a cliff (which TikTok influencers are already claiming based on Reddit threads...), we'll know that they built that 60M+ number even more heavily skewed older working age adults.
 
-## One question
-
-Where did your GTA VI hours come from? Reply and tell me what you stopped playing. I'll share the answers next week.
+I'm hoping it maintains and other console games have another large “black hole” game to contend with!
 
 Tristan
 
