@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. 4
 date: 2026-11-08
-category: Economics
+category: [Economics]
 excerpt: A growing economy can still leave most people behind.
 draft: true
 ---

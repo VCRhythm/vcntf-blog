@@ -1,7 +1,7 @@
 ---
 title: "Great Book"
 date: 2026-10-30
-category: "Notes"
+category: ["Notes"]
 excerpt: "I love books about rebels"
 ---
 Gary Stevenson is my new "people's champion." A working-class kid from Ilford who won a trading competition as a student and landed a seat on Citibank's trading floor, then made millions betting on interest rates in the years after the 2008 crash, and walked away because he couldn't unsee what the game was for.

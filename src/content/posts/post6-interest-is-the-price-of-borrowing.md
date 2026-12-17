@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. 3
 date: 2026-11-05
-category: Economics
+category: [Economics]
 excerpt: Thursday's Bank of England decision is not just a policy headline. It is a change in the price of borrowed money.
 draft: false
 words: "1100"

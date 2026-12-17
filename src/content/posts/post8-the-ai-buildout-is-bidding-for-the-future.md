@@ -1,7 +1,7 @@
 ---
 title: The AI Buildout Is Bidding for the Future
 date: 2026-11-10
-category: Economics
+category: [Economics]
 excerpt: AI is not only a technology story. It is a capital-demand story and helps explain why interest rates that affect *everything* have been changing
 draft: false
 words: "400"
@@ -33,5 +33,4 @@ If lending rates are being pushed by expected policy as well as by borrowers com
 All of which has led to signs that policy will continue to move: the Fed raised in September, held at 3.75% to 4% in October over two hawkish dissents. But a third, Governor Christopher Waller, has now since said he would back a quarter-point hike in December and more if inflation comes in hot. That has already started to show: CPI came in at 0.4% for the month, a tenth above the 0.3% consensus, with PPI due later this week.
 
 The next question is whether that spread keeps widening if the Fed moves in December.
-
 

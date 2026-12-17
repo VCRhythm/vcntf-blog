@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. 5
 date: 2026-11-17
-category: Economics
+category: [Economics]
 excerpt: October spending barely kept pace with inflation, so real demand slipped, while the AI buildout also sees cooling
 draft: false
 words: "400"

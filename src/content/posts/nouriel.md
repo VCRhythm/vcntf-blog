@@ -1,7 +1,7 @@
 ---
 title: "Nouriel Roubini: The Observations of Dr. Doom"
 date: 2026-11-11
-category: Economics
+category: [Economics]
 excerpt: "How Nouriel Roubini saw 2008 coming, why the misses belong alongside the hit, and what his 2026 scenarios say about the next landing."
 draft: true
 words: "600"

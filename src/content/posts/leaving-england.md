@@ -1,7 +1,7 @@
 ---
 title: Leaving England
 date: 2026-11-11
-category: Economics
+category: [Economics]
 excerpt: Bloomberg uses statistics as a scare tactic against taxing billionaires. Here is what the article doesn't say.
 draft: false
 words: "250"

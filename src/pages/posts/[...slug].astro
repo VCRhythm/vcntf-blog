@@ -20,7 +20,7 @@ const body = await inlineCharts(post.rendered?.html);
 ---
 <Base title={`${post.data.title} — VCNTF`}>
   <article class="prose">
-    <div class="meta">{post.data.category ?? 'Post'} · {formatDate(post.data.date, 'long')}</div>
+    <div class="meta">{(post.data.category ?? ['Post']).join(' · ')} · {formatDate(post.data.date, 'long')}</div>
     <h1>{post.data.title}</h1>
     <div class="body">
       {body ? <Fragment set:html={body} /> : <Content />}

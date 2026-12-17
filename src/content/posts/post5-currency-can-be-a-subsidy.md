@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. 2
 date: 2026-11-04
-category: Economics
+category: [Economics]
 excerpt: A Currency Can Be a Subsidy
 draft: false
 words: "500"
@@ -57,5 +57,4 @@ That means the policy had a distributional structure:
 The important point to take away is not simply that Japan promoted exports as it re-grew its presence in the global economy. The cost of supporting the export sector had to be paid by *someone*. 
 
 This story gets even more interesting as Japan's economy grows to the point where the U.S. eventually says **enough**. I'll cover that in a later post.
-
 

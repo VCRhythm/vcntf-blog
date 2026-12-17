@@ -1,7 +1,7 @@
 ---
 title: What If China Leaves the Dollar?
 date: 2026-11-11
-category: Economics
+category: [Economics]
 excerpt: A scenario, not a forecast. If US inflation ran hot enough that China decided the dollar wasn't worth holding, who pays?
 draft: true
 words: "600"

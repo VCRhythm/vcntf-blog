@@ -1,7 +1,7 @@
 ---
 title: Double Deep Economics
 date: 2026-11-02
-category: Economics
+category: [Economics]
 excerpt: Moving beyond scoreboards and stats
 ---
 I get sick of seeing a rise and fall explained using the same narrative. I get sick of seeing history waived off. I feel sick.

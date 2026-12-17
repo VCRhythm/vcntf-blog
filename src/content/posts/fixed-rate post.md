@@ -1,8 +1,15 @@
 ---
 title: Fixed Rates Don't work
-date: 2026-12-08
-category: Economics
+date: 2026-12-17
+category: Economics, Games
 excerpt: Fixed pegs have roughly 5 years before they break
-draft: true
-words: "100"
+draft: false
+words: "200"
 ---
+A country that fixes its exchange rate gives up two things at once: it loses control of its own interest rate, and it gives up the option of letting the currency absorb shocks (enter George Soros). The result is that fixed pegs rarely last. Klein and Shambaugh, studying a century of exchange rate regimes, call the impermanence of fixed rates a stylized fact: pegs break on a timescale of years, not decades. Obstfeld and Rogoff made the same point in 1995.
+
+That short lifespan isn't accident. Obstfeld and Rogoff called fixed rates a mirage for exactly this reason. To hold a peg, a central bank has to set policy for the anchor economy, not for its own. When the two economies need opposite things, the gap widens until the market decides the peg will break and forces the break. Fixed rates don't fail because they're badly run; they fail because they put the country in that position.
+
+Obstfeld and Rogoff do allow that pegs can work on a temporary basis with strong capital controls blocking market pressure and an independent central bank that can combat inflation without political pressures. But, even under these conditions, most economies (see Brazil) tend to suffer from a currency attack or hyperinflation at some point in the future.
+
+Don't believe me? Try it out with https://money.vcntf.com and let me know what you think!

@@ -1,7 +1,7 @@
 ---
 title: "Hours Played, Issue 2: Roblox Kept Its Hours. Now It’s Selling Them"
 date: 2026-12-23
-category: Games
+category: [Games]
 excerpt: "Roblox kept its hours. Now it’s selling them, five seconds before every free game."
 draft: true
 words: "338"

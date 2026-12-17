@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. x
 date: 2026-11-04
-category: Economics
+category: [Economics]
 excerpt: A Currency Can Be a Subsidy
 draft: true
 words:
@@ -25,7 +25,6 @@ words:
 - **The data gap.** How much of the 1960s export boom was the peg, and how much was productivity? 1971 is as close to an experiment as we get: the yen revalued about 17 percent in months, and exports kept growing anyway.
 
 - **One idea to carry away.** A subsidy ends when the side paying it decides it costs too much. The series question still applies: who gains, who loses, and through what channel — and now, who is still willing to pick up the bill?
-
 
 
 

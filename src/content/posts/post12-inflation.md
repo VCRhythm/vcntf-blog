@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. 6
 date: 2026-11-20
-category: Economics
+category: [Economics]
 excerpt: An interesting model suggesting a service-first marketplace may balk monetary policy attempts to rein in prices
 draft: false
 words: "400"

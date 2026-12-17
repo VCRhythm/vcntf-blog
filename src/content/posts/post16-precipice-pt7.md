@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. 7
 date: 2026-12-16
-category: Economics
+category: [Economics]
 excerpt: The Fed hiked and the bond market believed it, but the cost of a high real rate is landing on wages and hiring
 draft: false
 words: "800"

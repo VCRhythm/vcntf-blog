@@ -1,7 +1,7 @@
 ---
 title: At the Precipice of Interest, pt. 1
 date: 2026-11-03
-category: Economics
+category: [Economics]
 excerpt: Inflationary Signals from this week's ISM Report
 words: "400"
 ---
