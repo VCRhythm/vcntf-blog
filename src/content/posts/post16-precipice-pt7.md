@@ -4,11 +4,11 @@ date: 2026-12-16
 category: Economics
 excerpt: The Fed hiked and the bond market believed it, but the cost of a high real rate is landing on wages and hiring
 draft: false
-words: "710"
+words: "800"
 ---
 The Fed unanimously (which the betting markets had mostly solidified on about 2 weeks earlier) raised rates last Wednesday by a quarter point, taking the target range to 4.00% to 4.25%. Markets had (mostly) priced it for weeks, so the hike itself was not the news. But the idea that there will be possible *three* additional hikes next year was immediately reflected in the bond market.
 
-### Belief is in the Looong End
+### The Market Believes in the Fed... For Now
 
 In pt. 6 we looked at the worst case: rate hikes that slow everything except prices, until the public stops believing the Fed can win. If that were starting, long-term yields would *rise* after a hike, because lenders would want more to hold dollars through a decade of inflation.
 
@@ -36,9 +36,9 @@ In [pt. 3](/posts/post6-interest-is-the-price-of-borrowing/) and [The AI Buildou
 
 ### November Numbers
 
-- **CPI:** down 0.1% for the month and 3.7% over the year, from 4.1%. Gasoline fell 8.6%. Core rose 0.2%, shelter 0.4% and food 0.5%. The relief came from the pump. Services kept climbing, which is exactly the Phelps-Winter pattern from pt. 6.
+- **CPI:** down 0.1% for the month and 3.7% over the year, from 4.1%. Gasoline fell 8.6%. Core rose 0.2%, shelter 0.4% and food 0.5%. The relief came from the pump. Services kept climbing, which is exactly the Phelps-Winter pattern from [pt. 6](/posts//post12-inflation/).
 - **ISM:** in [pt. 1](/posts/post4/), I said the cliff arrives when the backlog of orders slides under 50. It hasn't. The backlog eased to 53.6 from 54.6. Something else happened instead: new orders rose to 56.9 while production fell to 54.8. In October factories were producing faster than orders came in, borrowing growth from future months. In November orders pulled ahead again. Prices eased to 70.2 from 75.2, and supplier deliveries slowed further, to 60.2.
-- **Jobs:** payrolls fell by 6,000. September and October were revised down by a combined 78,000, which leaves September at just 3,000. Unemployment held at 4.0%. Average hourly earnings are up 3.0% over the year.
+- **Jobs:** payrolls surprisingly fell by 6,000. September and October were revised down by a combined 78,000, which leaves September at just 3,000. Unemployment held at 4.0%. Average hourly earnings are up 3.0% over the year.
 
 ### Who pays now
 
@@ -51,10 +51,11 @@ So this cycle has an odd shape. The Fed is winning in the bond market, and the b
 ### WHAT TO WATCH
 
 - **UK CPI (Dec 16) and the Bank of England (Dec 17):** markets put the odds of a hike near 90%, but a Reuters poll of economists split 30 to 26 for a hold. UK inflation is 3.6%.
-- **December jobs report (Jan 8):** a second negative print would make the labor side of this hard to ignore.
+- **December jobs report (Jan 8):** a second negative print would make the labor side of this hard to ignore and may bring some more dovish attitude to the Fed.
 - **December ISM:** under 50 on the backlog is still the cliff.
 - **The 10-year breakeven:** if it starts climbing while the Fed is still hiking, the market has stopped believing. Then we've reached the precipice.
 
+Tristan
 ## Sources
 
 - [Federal Reserve H.15 selected interest rates](https://www.federalreserve.gov/releases/h15/)
