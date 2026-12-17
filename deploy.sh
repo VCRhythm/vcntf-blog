@@ -22,10 +22,12 @@ git fetch origin "$BRANCH"
 local_sha="$(git rev-parse "$BRANCH")"
 remote_sha="$(git rev-parse "origin/$BRANCH")"
 
-# 3. Nothing new on main -> warn and skip the deploy entirely.
+# 3. Nothing new on main: someone already pushed manually. Skip the push
+#    but still trigger the platform build so the app catches up.
+already_pushed=0
 if [[ "$local_sha" == "$remote_sha" ]]; then
-    echo "⚠️  No changes to deploy: $BRANCH matches origin/$BRANCH ($local_sha)."
-    exit 0
+    echo "ℹ️  $BRANCH already matches origin/$BRANCH ($local_sha) — skipping push, redeploying."
+    already_pushed=1
 fi
 
 # 4. Local main must be strictly ahead of origin; otherwise the push
@@ -36,7 +38,9 @@ if [[ "$(git merge-base "$local_sha" "$remote_sha")" != "$remote_sha" ]]; then
     exit 1
 fi
 
-git push origin "$BRANCH"
+if [[ "$already_pushed" == "0" ]]; then
+    VCNTF_DEPLOY_PUSH=1 git push origin "$BRANCH"
+fi
 doctl apps create-deployment "$APP" --wait
 phase="$(doctl apps list-deployments "$APP" --format Phase --no-header | head -1)"
 echo "Deployment phase: $phase"
