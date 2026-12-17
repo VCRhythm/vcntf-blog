@@ -1,0 +1,22 @@
+---
+import { BUTTONDOWN_USERNAME, NEWSLETTER } from '../lib/newsletter';
+const user = BUTTONDOWN_USERNAME.trim();
+---
+{user && (
+  <section class="subscribe" aria-labelledby="subscribe-title">
+    <h2 id="subscribe-title">Subscribe to {NEWSLETTER.name}</h2>
+    <p>{NEWSLETTER.pitch}</p>
+    <form
+      action={`https://buttondown.com/api/emails/embed-subscribe/${user}`}
+      method="post"
+      target="_blank"
+      class="embeddable-buttondown-form"
+    >
+      <label for="bd-email" class="sr-only">Email address</label>
+      <input type="email" name="email" id="bd-email" placeholder="you@example.com" autocomplete="email" required />
+      <input type="hidden" name="embed" value="1" />
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="fine">Free. Unsubscribe any time. Or follow by <a href="/rss.xml">RSS</a>.</p>
+  </section>
+)}
