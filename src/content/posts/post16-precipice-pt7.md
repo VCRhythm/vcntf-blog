@@ -32,7 +32,7 @@ xychart-beta
     line [1.0, 2.4, 1.9, 1.9, 2.5, 2.81]
 ```
 
-In [pt. 3](/posts/post6-interest-is-the-price-of-borrowing/) and [The AI Buildout Is Bidding for the Future](/posts/post8-the-ai-buildout-is-bidding-for-the-future/), I argued that this price is being set by borrowers, not by the Fed. AI companies borrowing for land, compute and electricity. Governments borrowing for energy and defense. That's still happening even as these same companies are getting hit hard in the market. Hyperscaler investment-grade bond issuance reached $218 billion by early October, more than double all of 2025. And as AI skepticism (and political push-back) arises from the public at large, lenders are charging them for it: their spread over the corporate index widened to 119 basis points, against 86 for the index as a whole.
+In [pt. 3](/posts/post6-interest-is-the-price-of-borrowing/) and [The AI Buildout Is Bidding for the Future](/posts/post8-the-ai-buildout-is-bidding-for-the-future/), I argued that this price is being set by borrowers, not by the Fed. AI companies borrowing for land, compute and electricity. Governments borrowing for energy and defense. That's still happening even as these same companies are getting hit hard in the market. Hyperscaler investment-grade bond issuance reached $218 billion by early October, more than double all of 2025. <mark style="background-color: #fff176; color: #171717;">In October, the five hyperscalers’ option-adjusted spread was 119 basis points, versus 86 for the broad U.S. investment-grade corporate index. That’s a premium of about 33 basis points.</mark>
 
 ### November Numbers
 
@@ -50,7 +50,7 @@ So this cycle has an odd shape. The Fed is winning in the bond market, and the b
 
 ### WHAT TO WATCH
 
-- **UK CPI (Dec 16) and the Bank of England (Dec 17):** markets put the odds of a hike near 90%, but a Reuters poll of economists split 30 to 26 for a hold. UK inflation is 3.6%.
+- <mark style="background-color: #fff176; color: #171717;"><strong>UK CPI and the Bank of England:</strong> UK inflation held at 3.6%. The Bank of England held its rate at 4.00% on December 17 in a 5–4 vote. Four members wanted 4.25%, and the committee left open a hike as soon as February.</mark>
 - **December jobs report (Jan 8):** a second negative print would make the labor side of this hard to ignore and may bring some more dovish attitude to the Fed.
 - **December ISM:** under 50 on the backlog is still the cliff.
 - **The 10-year breakeven:** if it starts climbing while the Fed is still hiking, the market has stopped believing. Then we've reached the precipice.
@@ -65,4 +65,4 @@ Tristan
 - [BLS Employment Situation, November 2026](https://www.bls.gov/news.release/empsit.nr0.htm)
 - [ISM Manufacturing PMI report, November 2026](https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html)
 - [LSEG FTSE Russell: AI's borrowing boom](https://www.lseg.com/en/insights/ftse-russell/ais-borrowing-boom-what-it-means-for-bond-indices)
-- [Reuters poll on the Bank of England, December 17](https://1027wbow.com/2026/12/10/boe-to-hold-rates-at-4-00-on-december-17-says-narrow-majority-of-economists-reuters-poll/)
+- <mark style="background-color: #fff176; color: #171717;"><a style="color: inherit;" href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026/">Bank of England: December 17 decision and minutes</a></mark>
