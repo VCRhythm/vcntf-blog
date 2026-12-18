@@ -6,7 +6,7 @@ category:
   - Hours Played
 excerpt: GTA VI took over 40% of console hours for launch week. Where did those hours come from?
 draft: false
-words: "800"
+words: "900"
 ---
 Nothing is more important than Hours. They can tell you how many players you have, how much time they’re playing, and how much they’re spending. And every hour your game wins, another game loses (although YouTube and TikTok are probably sharing your hours!)
 
@@ -24,7 +24,7 @@ A game that averages 10 hours a month from its players is incredibly healthy, be
 
 ## Every big launch is going steal someone’s hours
 
-Some of that time is new: lapsed players came back (old heads who are comparing this thing to San Andreas) and people took time off work. But the rest of it was borrowed from other console games like FIFA and Madden and even across other platforms. <mark style="background-color: #fff176; color: #171717;">Sensor Tower estimates that daily players across all other PlayStation games fell 38% in GTA VI’s first 11 days, compared with the 11 days before. Call of Duty fell 56%.</mark>
+Some of that time is new: lapsed players came back (old heads who are comparing this thing to San Andreas) and people took time off work. But the rest of it was borrowed from other console games like FIFA and Madden and even across other platforms. Sensor Tower estimates that daily players across all other PlayStation games fell 38% in GTA VI’s first 11 days, compared with the 11 days before. Call of Duty fell 56%.
 
 You can see the borrowing in mobile. US mobile game spending on GTA VI's launch day was $28.4 million, the lowest day of the year, per AppMagic. In the UK, spending on mobile action and strategy games fell 24.5% in the first days after release, per AppsFlyer.
 
@@ -34,9 +34,9 @@ The two platforms answered in different ways.
 
 **Fortnite counterprogrammed.** Epic gave away ITS ENTIRE STORE (to players lucky enough to find a rare chest pass by playing lots of hours) during GTA’s launch and released Chapter 8, called Infinite about two weeks later. Their development team is trying to drive for hours by removing the “back to menu” friction, so they developed a game where winning players (most likely their most engaged) are incentivized to press 1 button and to keep playing.
 
-**Roblox made creating cheaper.** Investment funds I spoke to after GTA’s launch implied that they were surprised Roblox hadn’t seen its hours hit. The public data backs them up: Roblox’s peak concurrent players fell just 1.9% the Saturday after launch and 0.4% the week after, per DA Davidson. <mark style="background-color: #fff176; color: #171717;">Console was the exception: Sensor Tower estimates Roblox’s daily players fell 26% on PlayStation and 12% on Xbox over those same 11 days.</mark> Even if you look past that Roblox is primarily a mobile and PC product (platforms GTA isn’t on) and F2P, you can also point to actions Roblox took to keep its creators (a slightly older cohort than their players) engaged.
+**Roblox made creating cheaper.** Investment funds I spoke to after GTA’s launch implied that they were surprised Roblox hadn’t seen its hours hit. The public data backs them up: Roblox’s peak concurrent players fell just 1.9% the Saturday after launch and 0.4% the week after, per DA Davidson. Roblox is primarily a mobile and PC product (platforms GTA isn't on) though Roblox did appear to be hit on *Console*, with Sensor Tower estimating that Roblox’s daily players fell 26% on PlayStation and 12% on Xbox over those same 11 days. 
 
-On December 8, Roblox began rolling out Build, its AI tool for making games on a phone, to age-verified US players aged 9 and up. Roblox says 1.3M players have already used it and more than 300k games have been published with it. The same week, it started paying eligible US creators every business day through Roblox Wallet. During Plus Days, December 3 to 7, Roblox paid for a 10% discount itself, so creators still earned the full price.
+Roblox attempted to keep its creators engaged during this time (a slightly older cohort than their players). On December 8, Roblox began rolling out Build, its AI tool for making games on a phone, to age-verified US players aged 9 and up. Roblox says 1.3M players have already used it and more than 300k games have been published with it. The same week, it started paying eligible US creators every business day through Roblox Wallet. During Plus Days, December 3 to 7, Roblox paid for a 10% discount itself, so creators still earned the full price.
 
 ### What I'm watching
 
@@ -53,7 +53,7 @@ Tristan
 - [Take-Two, GTA VI day-one sales](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records)
 - [Circana, Sony, AppMagic and AppsFlyer figures, via Game Dev Reports](https://gamedevreports.substack.com/p/games-and-numbers-november-19-december)
 - [GTA VI sales to December 14 (Alinea), VICE](https://www.vice.com/en/article/gta-6-sales-so-far-december-2026/)
-- <mark style="background-color: #fff176; color: #171717;"><a style="color: inherit;" href="https://www.forbes.com/sites/brianmazique/2026/12/03/in-its-first-11-days-gta-6-cut-call-of-duty-and-cyberpunk-playstation-players-in-half/">Console player declines in GTA VI’s first 11 days (Sensor Tower), Forbes</a></mark>
+- <a href="https://www.forbes.com/sites/brianmazique/2026/12/03/in-its-first-11-days-gta-6-cut-call-of-duty-and-cyberpunk-playstation-players-in-half/">Console player declines in GTA VI’s first 11 days (Sensor Tower), Forbes</a>
 - [Fortnite chest pass giveaway, GamesRadar](https://gamesradar.com/games/fortnite/as-gta-6-looms-fortnite-breaks-the-emergency-glass-almost-unlimited-free-skins-emotes-and-more-for-14-days-but-youll-basically-have-to-win-the-lottery-to-get-them)
 - [Fortnite Infinite, GamesRadar](https://www.gamesradar.com/games/fortnite/fortnite-infinite/)
 - [Roblox peak concurrent players after GTA VI (DA Davidson), Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/rblx-stock-upgraded-da-davidson-123921713.html)
