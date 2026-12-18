@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import { formatDate, getSortedPosts } from '../../lib/posts';
 import { inlineCharts } from '../../lib/charts';
 import Base from '../../layouts/Base.astro';
+import Subscribe from '../../components/Subscribe.astro';
 
 export async function getStaticPaths() {
   // Sorted newest-first: "previous" is the older entry, "next" is the newer one.
@@ -25,6 +26,7 @@ const body = await inlineCharts(post.rendered?.html);
     <div class="body">
       {body ? <Fragment set:html={body} /> : <Content />}
     </div>
+    <Subscribe />
   </article>
   <nav class="postnav" aria-label="Post navigation">
     {prev ? (

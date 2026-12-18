@@ -10,6 +10,7 @@ const { title = 'VCNTF' } = Astro.props;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate icon" href="/favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="alternate" type="application/rss+xml" title="VCNTF" href="/rss.xml" />
     <style is:global>
       :root { --bg:#fff; --ink:#1a1a1a; --ink-soft:#6b6b6b; --rule:#e2e2e2; --code-bg:#f4f4f4; }
       @media (prefers-color-scheme: dark) {
@@ -64,6 +65,18 @@ const { title = 'VCNTF' } = Astro.props;
       .prose .body th, .prose .body td { padding:5px 14px 5px 0; border-bottom:1px solid var(--rule); text-align:left; color:var(--ink); }
       .prose .body th { color:var(--ink-soft); font-weight:600; }
       .prose .body td:last-child, .prose .body th:last-child { text-align:right; padding-right:0; }
+      /* Newsletter sign-up at the end of each post */
+      .subscribe { margin:56px 0 0; padding:22px 22px 18px; border:1px solid var(--rule); border-radius:6px; }
+      .subscribe h2 { font-size:19px; margin:0 0 6px; }
+      .subscribe p { margin:0 0 14px; color:var(--ink-soft); font-size:15px; }
+      .subscribe form { display:flex; gap:8px; flex-wrap:wrap; }
+      .subscribe input[type=email] { flex:1 1 220px; min-width:0; padding:9px 11px; font:inherit; font-size:16px; color:var(--ink); background:var(--bg); border:1px solid var(--rule); border-radius:4px; }
+      .subscribe input[type=email]:focus { outline:2px solid var(--ink-soft); outline-offset:1px; }
+      .subscribe button { padding:9px 16px; font:inherit; font-size:15px; font-weight:600; color:var(--bg); background:var(--ink); border:none; border-radius:4px; cursor:pointer; }
+      .subscribe button:hover { opacity:.85; }
+      .subscribe .fine { margin:12px 0 0; font-size:13px; }
+      .subscribe .fine a { text-decoration:underline; }
+      .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
       .postnav { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:56px; padding-top:20px; border-top:1px solid var(--rule); }
       .postnav a { display:flex; flex-direction:column; gap:2px; min-width:0; }
       .postnav a:hover { text-decoration:none; }
@@ -92,6 +105,7 @@ const { title = 'VCNTF' } = Astro.props;
       </main>
       <footer class="site">
         <span>© 2026 VCNTF</span>
+        <a href="/rss.xml">RSS</a>
       </footer>
     </div>
     <script>
