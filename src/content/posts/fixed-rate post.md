@@ -3,7 +3,6 @@ title: Fixed Rates Don't work
 date: 2026-12-17
 category:
   - Economics
-  - Games
 excerpt: Fixed pegs have roughly 5 years before they break
 draft: false
 words: "400"
