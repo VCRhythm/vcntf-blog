@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "post17-tuning-the-slot-machine.md",
+                "file": "nouriel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "post17-tuning-the-slot-machine"
+              "title": "nouriel"
             }
           }
         ]
@@ -187,8 +187,8 @@
   },
   "active": "71eb011d295f2331",
   "lastOpenFiles": [
-    "post2.md",
     "post17-tuning-the-slot-machine.md",
+    "post2.md",
     "post1.md",
     "post15-hours-played-2.md",
     "post14-hours-played-1.md",
