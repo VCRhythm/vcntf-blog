@@ -4,9 +4,9 @@ date: 2026-12-19
 category:
   - Development
   - Games
-excerpt: Three months and 22 bug loops later, the reward still comes on a variable schedule, but I'm not the one pulling the lever anymore.
+excerpt: Three months and 22 bug loops later... how I'm trying to step back from the casino floor
 draft: false
-words: "1400"
+words: "1500"
 ---
 In April, I wrote [a short post](/posts/post2/) comparing LLM-driven development to the intermittent rewards every game designer knows. You pull the prompt, wait an unpredictable amount of time, and the reward comes. Sometimes it's a surprisingly good end-to-end feature. Sometimes it's so unusable that fixing it costs more than building it yourself would have.
 
@@ -71,3 +71,5 @@ That last list is where the real limit shows up. When I asked the loop about the
 The reward still comes on a variable schedule. A run still comes back surprisingly good or completely unusable, and I still can't tell which until it lands. What changed is that I can see the table: roughly 72% steady currency, 22% near misses I'll have to finish myself, 6% duds, and every so often, a 400-commit hole.
 
 It's been a strong enough product to get my projects across the line, in a reviewable shape, and ready to ship as a team of 1 on a limited token budget. Now the surprise drops still come as a bonus (Fable put together a nice first-person RPG framework last weekend with limited initial design), but I'm no longer sitting there at my desk watching the code stream by and pulling the lever at each "turn."
+
+Tristan

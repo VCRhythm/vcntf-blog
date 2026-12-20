@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "nouriel.md",
+                "file": "post17-tuning-the-slot-machine.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "nouriel"
+              "title": "post17-tuning-the-slot-machine"
             }
           }
         ]
@@ -187,6 +187,7 @@
   },
   "active": "71eb011d295f2331",
   "lastOpenFiles": [
+    "nouriel.md",
     "post17-tuning-the-slot-machine.md",
     "post2.md",
     "post1.md",
@@ -197,7 +198,6 @@
     "post12-inflation.md",
     "post6-interest-is-the-price-of-borrowing.md",
     "post5-currency-can-be-a-subsidy.md",
-    "nouriel.md",
     "yen troubles.md",
     "post16-precipice-pt7.md",
     "postx-nixon.md",
