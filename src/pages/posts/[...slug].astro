@@ -4,29 +4,56 @@ import { formatDate, getSortedPosts } from '../../lib/posts';
 import { inlineCharts } from '../../lib/charts';
 import Base from '../../layouts/Base.astro';
 import Subscribe from '../../components/Subscribe.astro';
+import { AUTHOR, describePost, postData, relatedPosts } from '../../lib/seo';
+import { shareImage } from '../../lib/share-image';
 
 export async function getStaticPaths() {
   // Sorted newest-first: "previous" is the older entry, "next" is the newer one.
   const posts = await getSortedPosts();
   return posts.map((p, i) => ({
     params: { slug: p.id },
-    props: { post: p, prev: posts[i + 1] ?? null, next: posts[i - 1] ?? null },
+    props: {
+      post: p,
+      prev: posts[i + 1] ?? null,
+      next: posts[i - 1] ?? null,
+      // The posts before and after already have links of their own.
+      related: relatedPosts(p, posts, [posts[i + 1]?.id, posts[i - 1]?.id].filter((id) => id !== undefined)),
+    },
   }));
 }
 
-const { post, prev, next } = Astro.props;
+const { post, prev, next, related } = Astro.props;
 const { Content } = await render(post);
 // Charts are written into the page here, so they can use the theme's colors.
 const body = await inlineCharts(post.rendered?.html);
+const isGames = post.data.category?.includes('Games') ?? false;
+
+const { title, date } = post.data;
+const description = describePost(post.data.excerpt, post.body);
+const image = shareImage(post.id, post.body);
+const data = postData({ title, description, date, image, path: `/posts/${post.id}/` });
 ---
-<Base title={`${post.data.title} — VCNTF`}>
+<Base title={`${title} — VCNTF`} shareTitle={title} description={description} image={image} published={date} data={data}>
   <article class="prose">
-    <div class="meta">{(post.data.category ?? ['Post']).join(' · ')} · {formatDate(post.data.date, 'long')}</div>
+    <div class="meta">{(post.data.category ?? ['Post']).join(' · ')} · {formatDate(post.data.date, 'long')} · By <a href={AUTHOR.path} rel="author">{AUTHOR.name}</a></div>
     <h1>{post.data.title}</h1>
     <div class="body">
       {body ? <Fragment set:html={body} /> : <Content />}
     </div>
     <Subscribe />
+    {(related.length > 0 || isGames) && (
+      <aside class="related" aria-label="More from VCNTF">
+        {related.length > 0 && (
+          <Fragment>
+            <h2>Related posts</h2>
+            <ul>
+              {related.map((p) => <li><a href={`/posts/${p.id}/`}>{p.data.title}</a></li>)}
+            </ul>
+          </Fragment>
+        )}
+        {isGames && <p>I help studios and creators build game economies and improve retention. <a href="/consulting/">See consulting</a></p>}
+      </aside>
+    )}
   </article>
   <nav class="postnav" aria-label="Post navigation">
     {prev ? (

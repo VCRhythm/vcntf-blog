@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { aboutData } from '../../lib/seo';
 ---
-<Base title="About — VCNTF">
+<Base title="About Tristan Hardy — VCNTF" description="Tristan Hardy led product teams on Fortnite at Epic Games for seven years. He now builds Roblox games, advises on game economies and writes VCNTF." data={aboutData()}>
   <section class="about">
     <div class="masthead">
       <img class="portrait" src="/author.jpg" alt="Tristan Hardy" width="640" height="853" />

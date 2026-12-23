@@ -1,5 +1,26 @@
 ---
-const { title = 'VCNTF' } = Astro.props;
+import { AUTHOR, SITE, absolute, scriptJson } from '../lib/seo';
+import { DEFAULT_SHARE_IMAGE } from '../lib/share-image';
+
+interface Props {
+  title?: string;
+  /** Title for link previews, without the site name. Defaults to `title`. */
+  shareTitle?: string;
+  description?: string;
+  image?: string;
+  /** Set on posts: marks the page as an article published on this date. */
+  published?: Date;
+  /** Structured data (schema.org) for search engines. */
+  data?: object;
+  /** Keeps the page out of search results. */
+  noindex?: boolean;
+}
+
+const {
+  title = SITE.name, shareTitle = title, description, image = DEFAULT_SHARE_IMAGE, published, data, noindex = false,
+} = Astro.props;
+// Every page has one address, on the main domain and with a closing slash.
+const url = absolute(Astro.url.pathname.replace(/\/?$/, '/'));
 ---
 <!doctype html>
 <html lang="en">
@@ -7,6 +28,18 @@ const { title = 'VCNTF' } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={url} />}
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:type" content={published ? 'article' : 'website'} />
+    <meta property="og:title" content={shareTitle} />
+    {description && <meta property="og:description" content={description} />}
+    {!noindex && <meta property="og:url" content={url} />}
+    <meta property="og:image" content={absolute(image)} />
+    {published && <meta property="article:published_time" content={published.toISOString()} />}
+    {published && <meta property="article:author" content={absolute(AUTHOR.path)} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    {data && <script type="application/ld+json" is:inline set:html={scriptJson(data)} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate icon" href="/favicon.ico" sizes="32x32" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -77,6 +110,13 @@ const { title = 'VCNTF' } = Astro.props;
       .subscribe .fine { margin:12px 0 0; font-size:13px; }
       .subscribe .fine a { text-decoration:underline; }
       .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+      /* Links to other posts, and to Consulting on games posts */
+      .related { margin:40px 0 0; }
+      .related h2 { font-size:15px; font-weight:normal; color:var(--ink-soft); margin:0 0 8px; }
+      .related ul { list-style:none; margin:0; padding:0; }
+      .related li { margin:0 0 6px; font-weight:600; font-size:16px; line-height:1.4; }
+      .related p { margin:18px 0 0; font-size:15px; color:var(--ink-soft); }
+      .related p a { text-decoration:underline; }
       .postnav { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:56px; padding-top:20px; border-top:1px solid var(--rule); }
       .postnav a { display:flex; flex-direction:column; gap:2px; min-width:0; }
       .postnav a:hover { text-decoration:none; }

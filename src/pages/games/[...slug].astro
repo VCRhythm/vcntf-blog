@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import { describePost } from '../../lib/seo';
 
 export async function getStaticPaths() {
   const games = await getCollection('games', ({ data }) => !data.draft);
@@ -13,7 +14,7 @@ const started = game.data.started.getUTCFullYear(); // the date is read as midni
 const link = game.data.link ? new URL(game.data.link) : null;
 const linkLabel = link?.host.endsWith('roblox.com') ? 'Play on Roblox' : link?.host;
 ---
-<Base title={`${game.data.title} — VCNTF`}>
+<Base title={`${game.data.title} — VCNTF`} shareTitle={game.data.title} description={describePost(game.data.tagline, game.body)}>
   <article class="prose">
     <div class="meta">{game.data.platform} · {game.data.status} · Since {started}</div>
     <h1>{game.data.title}</h1>
