@@ -1,5 +1,6 @@
 ---
-title: At the Precipice of Interest, pt. 5
+title: "Shoppers Paid More and Bought Less in October"
+series: "At the Precipice of Interest, pt. 5"
 date: 2026-11-17
 category: [Economics]
 excerpt: October spending barely kept pace with inflation, so real demand slipped, while the AI buildout also sees cooling

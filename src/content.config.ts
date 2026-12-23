@@ -5,6 +5,8 @@ const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
   schema: z.object({
     title: z.string(),
+    // Series name and part, shown as a line under the headline.
+    series: z.string().optional(),
     date: z.coerce.date(),
     category: z.array(z.string()).optional(),
     excerpt: z.string().optional(),

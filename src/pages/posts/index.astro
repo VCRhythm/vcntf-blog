@@ -12,6 +12,7 @@ const posts = await getSortedPosts();
         <li class="postrow">
           <a href={`/posts/${p.id}/`}>
             <h3>{p.data.title}</h3>
+            {p.data.series && <div class="series">{p.data.series}</div>}
             <div class="meta">{(p.data.category ?? ['Post']).join(' · ')} · {formatDate(p.data.date)}</div>
             {p.data.excerpt && <p class="excerpt">{p.data.excerpt}</p>}
           </a>

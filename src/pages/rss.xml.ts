@@ -12,13 +12,14 @@ export async function GET() {
     .filter((p) => !p.data.draft)
     .map((p) => {
       const url = `${SITE_URL}/posts/${p.id}/`;
+      const description = [p.data.series, p.data.excerpt].filter(Boolean).join(': ');
       return [
         '<item>',
         `<title>${esc(p.data.title)}</title>`,
         `<link>${url}</link>`,
         `<guid isPermaLink="true">${url}</guid>`,
         `<pubDate>${p.data.date.toUTCString()}</pubDate>`,
-        p.data.excerpt ? `<description>${esc(p.data.excerpt)}</description>` : '',
+        description ? `<description>${esc(description)}</description>` : '',
         '</item>',
       ].join('');
     })

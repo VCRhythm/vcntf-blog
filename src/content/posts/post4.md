@@ -1,5 +1,6 @@
 ---
-title: At the Precipice of Interest, pt. 1
+title: "When the Factory Backlog Runs Out, the Fed Won't Have Room to Cut"
+series: "At the Precipice of Interest, pt. 1"
 date: 2026-11-03
 category: [Economics]
 excerpt: Inflationary Signals from this week's ISM Report

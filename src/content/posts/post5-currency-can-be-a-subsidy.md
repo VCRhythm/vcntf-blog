@@ -1,5 +1,6 @@
 ---
-title: At the Precipice of Interest, pt. 2
+title: "Japan's Weak Yen Was a Subsidy Its Households Paid For"
+series: "At the Precipice of Interest, pt. 2"
 date: 2026-11-04
 category: [Economics]
 excerpt: A Currency Can Be a Subsidy
